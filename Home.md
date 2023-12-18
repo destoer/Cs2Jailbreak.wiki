@@ -1,6 +1,7 @@
 # Known issues
 
 CURRENTLY BROKEN ON WINDOWS 
+
 LR weapon drop prevention
 
 Hud does not update bullets in shot for shot, mag for mag, Russian roulette
