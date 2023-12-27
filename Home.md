@@ -4,10 +4,6 @@ CURRENTLY BROKEN ON WINDOWS
 
 LR weapon drop prevention
 
-Hud does not update bullets in shot for shot, mag for mag, Russian roulette
-
-Warden colour does not work unless it is auto warden at round start
-
 Respawn does not work reliably in riot lr (temp disabled)
 
 
