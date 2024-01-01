@@ -94,6 +94,7 @@ Respawn does not work reliably in riot lr (temp disabled)
 "ct_swap_only": false,
 
 // Lr enables
+
 "enable_riot": false,
 
 "hide_kills": false,
